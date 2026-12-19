@@ -1,6 +1,6 @@
 # Passerelle for Laravel
 
-Mobile money payments in your Laravel app with [Passerelle](https://github.com/nativia-co/passerelle): a client configured from your `.env`, and webhooks that arrive as Laravel events once their signature is checked. It is a thin layer on [the PHP client](../php/README.md), which documents the calls, the errors and the idempotency keys.
+Mobile money payments in your Laravel app with [Passerelle](https://github.com/nativia-co/passerelle): a client configured from your `.env`, and webhooks that arrive as Laravel events once their signature is checked. It is a thin layer on [the PHP client](https://github.com/nativia-co/passerelle/blob/main/sdk/php/README.md), which documents the calls, the errors and the idempotency keys.
 
 > **Status: preview.** The API can still change before 1.0.
 

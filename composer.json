@@ -6,6 +6,10 @@
     "type": "library",
     "keywords": ["laravel", "mobile money", "momo", "orange money", "wave", "mpesa", "payments", "africa"],
     "homepage": "https://github.com/nativia-co/passerelle",
+    "support": {
+        "issues": "https://github.com/nativia-co/passerelle/issues",
+        "source": "https://github.com/nativia-co/passerelle/tree/main/sdk/laravel"
+    },
     "require": {
         "php": "^8.2",
         "laravel/framework": "^12.0 || ^13.0",
