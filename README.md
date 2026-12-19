@@ -6,12 +6,9 @@ Mobile money payments in your Laravel app with [Passerelle](https://github.com/n
 
 ## Install
 
-Laravel 12 or 13. Not on Packagist yet. Until then, install it from a clone of this repository:
+Laravel 12 or 13.
 
 ```bash
-git clone https://github.com/nativia-co/passerelle.git
-cd my-app
-composer config repositories.passerelle path "../passerelle/sdk/*"
 composer require nativia/passerelle-laravel
 ```
 
