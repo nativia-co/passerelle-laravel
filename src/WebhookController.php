@@ -25,8 +25,9 @@ final class WebhookController
             return response($e->getMessage(), 400);
         }
 
-        // Passerelle delivers at least once, and again after any answer but a 2xx. An event counts as
-        // handled only once its listeners are done: if one fails, or the server stops, it comes back.
+        // Passerelle sends an event again when it gets no 2xx within 10 seconds, for a little over an
+        // hour, so it can arrive more than once. An event counts as handled only once its listeners are done: if one fails, or
+        // this server stops, a later retry brings it back, if one is still due.
         $handled = "passerelle:event:{$event->id}";
         $lock = Cache::lock("$handled:lock", 60);
         if (!$lock->get()) {

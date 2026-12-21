@@ -62,14 +62,14 @@ class UpdateOrder
         match ($event->type) {
             EventType::PaymentSucceeded => $order?->markAsPaid(),
             EventType::PaymentFailed, EventType::PaymentExpired => $order?->increment('payment_tries'),
-            default => null, // PaymentUnconfirmed: do not deliver, do not cancel, the final event follows
+            default => null, // PaymentUnconfirmed: do not deliver, do not cancel, wait for the final event
         };
     }
 }
 ```
 
 - Each event is handled once. Your cache remembers the ones already handled for a week: use one your servers share (database, Redis), not `array`.
-- If a listener throws, Passerelle sends the event again and every listener runs again. Queue the slow ones (`ShouldQueue`).
+- If a listener throws, the route answers with an error, so Passerelle sends the event again, for a little over an hour, and every listener runs again. Queue the slow ones (`ShouldQueue`).
 - The route has no session and no CSRF token: the signature proves who is calling.
 
 ## Settings
