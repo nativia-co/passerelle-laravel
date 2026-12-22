@@ -1,7 +1,7 @@
 {
     "name": "nativia/passerelle-laravel",
     "description": "Passerelle for Laravel: mobile money payments in Africa with a configured client and verified webhooks as Laravel events.",
-    "version": "0.5.2",
+    "version": "0.5.3",
     "license": "Apache-2.0",
     "type": "library",
     "keywords": ["laravel", "mobile money", "momo", "orange money", "wave", "mpesa", "payments", "africa"],
