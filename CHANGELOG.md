@@ -1,3 +1,7 @@
+## 0.5.4
+
+- No change in the package: published with Passerelle 0.5.4.
+
 ## 0.5.3
 
 - Comments and README only: they say what webhook delivery does today. No change in behaviour.
